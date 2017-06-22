@@ -1,6 +1,6 @@
 # Censo Icm
 
-CensoApp é um aplicativo para dispositivos **android **que auxilia no monitoramento e análise da frequência e informações pertinentes aos cultos da [Icm - Azenha RS](http://icmazenha.com/).
+CensoApp é um aplicativo para dispositivos **android** que auxilia no monitoramento e análise da frequência e informações pertinentes aos cultos da [Icm - Azenha RS](http://icmazenha.com/).
 
 As informações são armazenadas em um banco de dados online, permitindo que os dados possam ser acessados e manipulados de qualquer celular que tenha o aplicativo instalada.
 
@@ -28,7 +28,7 @@ Atualmente o aplicativo encontra-se na versão beta e possui as seguintes funcio
 ### Telas do aplicativo (v. beta)
 ![](https://github.com/luucasAlbuq/censo-icm/blob/master/app/screenshots/geral.png)
 
-### Exemplo de excel derado
+### Exemplo de excel gerado
 ![](http://icons.iconarchive.com/icons/ziggy19/microsoft-office-mac-tilt/24/Excel-icon.png)[Arquivo](https://github.com/luucasAlbuq/censo-icm/blob/master/app/screenshots/relatorio_censo_icm_1498059847968.xls)
 
 ### Exemplo de análise geral salva no dispositivo
